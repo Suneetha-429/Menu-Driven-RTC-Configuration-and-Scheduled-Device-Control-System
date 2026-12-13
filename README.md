@@ -1,8 +1,17 @@
 # Menu-Driven-RTC-Configuration-and-Scheduled-Device-Control-System
 Developed an embedded automation system using LPC2148 and Embedded C to configure RTC date/time and schedule device ON/OFF operations through a 4×4 keypad. Displays real-time information on a 16×2 LCD and automatically controls an LED using normal and overnight scheduling.
 
-## Project Overview
-This project is an embedded C application developed using the LPC2148 ARM7 microcontroller. It provides a menu-driven interface to configure the Real-Time Clock (RTC) and schedule automatic device ON/OFF operations.
+## Project Overview 
+This project is an embedded C application developed using the LPC2148 ARM7 microcontroller. It provides a menu-driven interface to configure the Real-Time Clock (RTC) and schedule automatic device ON/OFF operations. The system displays the current date and time on an LCD and automatically controls the device according to user-defined schedules.
+
+##Block diagram
+LPC2148 RTC Configuration and Scheduled Device Control Block DiagramBlock Diagram Explanation:
+- 4×4 Matrix Keypad: Used to enter RTC settings and device ON/OFF times.
+- Switch: Activates the configuration menu through an external interrupt (EINT).
+- RTC: Maintains the current date and time.
+- LPC2148: Processes inputs, manages RTC settings and controls the device.
+- LCD: Displays current date, time and device status.
+- Device (LED): Indicates the scheduled ON/OFF state.
 
 ## Hardware Components
 - LPC2148 ARM7 Microcontroller
@@ -53,7 +62,8 @@ The user presses the external configuration switch to open the menu. The keypad 
 - Hardware testing and clock configuration are required.
 
 ## Application
-This project demonstrates embedded system programming, RTC interfacing, keypad and LCD interfacing, external interrupts and scheduled device control.
+This project demonstrates embedded system programming, RTC interfacing, keypad and LCD interfacing, external interrupts and scheduled device control.Menu-Driven RTC Configuration and Scheduled Device Control System
+
 
 
 Developed by

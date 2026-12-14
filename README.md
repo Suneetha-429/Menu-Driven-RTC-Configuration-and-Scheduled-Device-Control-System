@@ -5,6 +5,7 @@ Developed an embedded automation system using LPC2148 and Embedded C to configur
 This project is an embedded C application developed using the LPC2148 ARM7 microcontroller. It provides a menu-driven interface to configure the Real-Time Clock (RTC) and schedule automatic device ON/OFF operations. The system displays the current date and time on an LCD and automatically controls the device according to user-defined schedules.
 
 ##LPC2148 RTC Configuration and Scheduled Device Control System Block Diagram Explanation:
+
 ![LPC2148 Block Diagram](./blockdiagram.png)
 
 - 4×4 Matrix Keypad: Used to enter RTC settings and device ON/OFF times.
